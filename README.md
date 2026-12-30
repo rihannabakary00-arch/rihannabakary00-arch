@@ -31,3 +31,18 @@ To build useful digital solutions, continuously improve my skills, and share kno
 ---
 
 ⭐ Thanks for visiting my profile!
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rihannabakary00-arch&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rihannabakary00-arch&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Activity
+
+![GitHub Streak](https://streak-stats.demolab.com?user=rihannabakary00-arch&theme=tokyonight)
+
+---
